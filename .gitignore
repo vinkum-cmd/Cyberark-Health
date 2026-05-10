@@ -1,0 +1,25 @@
+# Generated health-check output. These contain environment-specific hostnames,
+# IPs, usernames, logs, event data, API results, and report evidence.
+Evidence/**
+!Evidence/.gitkeep
+!Evidence/ManualUploads/
+Evidence/ManualUploads/**
+!Evidence/ManualUploads/.gitkeep
+
+Logs/**
+!Logs/.gitkeep
+
+Reports/**
+!Reports/.gitkeep
+
+# Temporary/editor artifacts.
+*.tmp
+*.bak
+~$*
+Thumbs.db
+Desktop.ini
+
+# Local source/reference documents. Keep these outside public sharing unless
+# you have reviewed and approved their contents for distribution.
+CyberArk-Health.docx
+CyberArk_Health_Check_Consulting_Playbook.docx

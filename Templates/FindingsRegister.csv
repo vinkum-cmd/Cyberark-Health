@@ -1,0 +1,4 @@
+ID,Component,Finding Description,Impact,Likelihood,Total Score,Severity,Evidence,Recommendation,Owner,Status,SOX,PCI-DSS,ISO 27001
+CA-HC-001,PVWA,TBD,5,4,20,Critical,TBD,TBD,TBD,Open,TBD,TBD,TBD
+CA-HC-002,CPM,TBD,4,4,16,High,TBD,TBD,TBD,Open,TBD,TBD,TBD
+CA-HC-003,Vault,TBD,4,3,12,Medium,TBD,TBD,TBD,Open,TBD,TBD,TBD
